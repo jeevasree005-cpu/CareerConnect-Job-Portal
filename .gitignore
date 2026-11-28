@@ -1,0 +1,29 @@
+# Frontend
+node_modules/
+dist/
+
+# Backend
+target/
+*.class
+*.jar
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# Uploaded files
+uploads/
+
+# Backup files
+*.zip
+*Backup*.sql
+*backup*.sql
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
+.DS_Store

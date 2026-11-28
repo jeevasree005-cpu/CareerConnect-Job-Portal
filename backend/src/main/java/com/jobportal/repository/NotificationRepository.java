@@ -1,0 +1,8 @@
+package com.jobportal.repository;
+import com.jobportal.model.Notification;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.*;
+public interface NotificationRepository extends JpaRepository<Notification,Long>{
+ List<Notification> findByRecipientIdOrderByCreatedAtDesc(Long id);
+ Optional<Notification> findByIdAndRecipientId(Long id,Long recipientId);
+}
